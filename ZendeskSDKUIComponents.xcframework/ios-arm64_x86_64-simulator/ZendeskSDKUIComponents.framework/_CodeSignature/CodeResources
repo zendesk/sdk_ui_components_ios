@@ -18,7 +18,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		cJHJ5X38QJiBetd4IpbhXxku5IM=
+		l2t1wWbtLIUHQVIeRMKmSG07X3k=
 		</data>
 		<key>Localizable/PluralLocalizableKeys.stringsdict</key>
 		<data>
@@ -123,6 +123,15 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>Localizable/eu.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			qEk2GjlQWLz9qrbQboLSbaPNpoQ=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
 		<key>Localizable/fi.lproj/Localizable.strings</key>
 		<dict>
 			<key>hash</key>
@@ -155,6 +164,15 @@
 			<key>hash</key>
 			<data>
 			wKEtmm3n3OUROsh9IpbE6bFpLl4=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
+		<key>Localizable/gl.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			C9SMz12cmdO6Ifjr0jnpPOcmc9c=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -290,6 +308,24 @@
 			<key>hash</key>
 			<data>
 			dHh+/FFAnTPb7h9EDzHNfFXs8w8=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
+		<key>Localizable/oc-ES.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			q0zwwIOmwFHKhOt2vuXobix3rsA=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
+		<key>Localizable/oc.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			q0zwwIOmwFHKhOt2vuXobix3rsA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -449,43 +485,43 @@
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		Xs1IoF0BSyTHCyQadOljLf0xEKU=
+		whJLzr+0damFqj6CWx0yHfJmUo8=
 		</data>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		2BCOX5EpToI42aP0KiYiC5LVy5U=
+		vo9hvsW35SYXWXDC23bLMtIntlE=
 		</data>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		uF1A3v6DVSZVLzGurfotSHcHtgw=
+		lKi0XHtl7p37EX5sjEdBi6P9hiY=
 		</data>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		2BCOX5EpToI42aP0KiYiC5LVy5U=
+		vo9hvsW35SYXWXDC23bLMtIntlE=
 		</data>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ZD3UkvHkQRaOMo2LuPpSl3KathY=
+		lYViginEo28UMaN851HxY0ZTjSw=
 		</data>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		Xs1IoF0BSyTHCyQadOljLf0xEKU=
+		whJLzr+0damFqj6CWx0yHfJmUo8=
 		</data>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		s8Uu91eOGx1n2+iTz898Ak5rDpg=
+		p3PcabV4y8ScVRFaUAMc+inhowQ=
 		</data>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		u6NThyjMoex29ixu5RIQtpq07Ug=
+		5YD4cC69bhy6mpRw7KfMI5J1hLQ=
 		</data>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		s8Uu91eOGx1n2+iTz898Ak5rDpg=
+		p3PcabV4y8ScVRFaUAMc+inhowQ=
 		</data>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5/Qh8q2SennKWNtllrg9BD+24hA=
+		v3tj6MGtoJBL+Ur3109trx/CcIg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -625,6 +661,15 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>Localizable/eu.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			t07NRnow4+Jgen4ziGnl2/2dGdqNBCUbffxipK6UdLQ=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
 		<key>Localizable/fi.lproj/Localizable.strings</key>
 		<dict>
 			<key>hash2</key>
@@ -657,6 +702,15 @@
 			<key>hash2</key>
 			<data>
 			bAQa5ERvHX1+7YA5goLacEB6f4r+ADhmmtBTewD/6sA=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
+		<key>Localizable/gl.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			CGdePN4Gmc3TL6k/SZhxed4EyhmyxDVN2qkuXxCkzqA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -792,6 +846,24 @@
 			<key>hash2</key>
 			<data>
 			FhX1Ae6sadPGM55Li8/QSYL4EkQK7hXZff2dLsClmrg=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
+		<key>Localizable/oc-ES.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			pVfCRMvnSm0CDBUxCtl7Av9srPHxjmoAhKD40obTlv0=
+			</data>
+			<key>optional</key>
+			<true/>
+		</dict>
+		<key>Localizable/oc.lproj/Localizable.strings</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			pVfCRMvnSm0CDBUxCtl7Av9srPHxjmoAhKD40obTlv0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -953,70 +1025,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3KIPuldijutlZrRfcZsfe2EZimfka3vnC2OmW8o+d9w=
+			QnEXUz/CoMHsrKDIu0pp1QMROgoBZqpGwmQ6PTQ2eWk=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pC4lgvgfDkE11Ws7YxxoxUslK4ZbT4MrkH7jj46ypPY=
+			vVLBEbZ/YleL/EKOBM2MFe1lNVsCaT1pEphATxR9nks=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JKFFlNJF/QCMzuToJSI5xyeTI1xT2oCppFAPmj35ZQc=
+			D1YxSLfztwcKCjnagq7HX6pHrBYSNd0A+daDmFA4Tf4=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pC4lgvgfDkE11Ws7YxxoxUslK4ZbT4MrkH7jj46ypPY=
+			vVLBEbZ/YleL/EKOBM2MFe1lNVsCaT1pEphATxR9nks=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GzB6xgbcEA8FB82l0rWCnCQEfFvHJXi8JizUxpsiCpw=
+			Am9azj7hHw3FxgUvXhJ7JRP+iOCx+fdg6bljhj60gMQ=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3KIPuldijutlZrRfcZsfe2EZimfka3vnC2OmW8o+d9w=
+			QnEXUz/CoMHsrKDIu0pp1QMROgoBZqpGwmQ6PTQ2eWk=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7ZbFN9QQ+hx3r81k7dYuMEA0ry3MgtaebiXEHiPq3g=
+			/UhGSyMH3i715fz0IR4lQUkzNbuJwx1SKf15OPgF5fM=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Uc/o+wG5r1fzRhA0OE7oq6OoVMZrtQaKWE+ekU8sEjs=
+			7rwgpmK2swnv+Huer9zoi+ZW5s9XXhWcXVptT/Qn3JM=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7ZbFN9QQ+hx3r81k7dYuMEA0ry3MgtaebiXEHiPq3g=
+			/UhGSyMH3i715fz0IR4lQUkzNbuJwx1SKf15OPgF5fM=
 			</data>
 		</dict>
 		<key>Modules/ZendeskSDKUIComponents.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+0Q5dJp8C0eSqy4BPQOgsUXkobvZnzcyJ8JavzOvqjc=
+			HljK8ZwzCuKyrFxxzoy3tnnuV31h0Opgy48Io/G8pvc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

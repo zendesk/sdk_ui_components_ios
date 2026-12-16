@@ -2000,6 +2000,49 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Function",
+            "name": "richTextAttributedString",
+            "printedName": "richTextAttributedString(fromHTML:traitCollection:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSAttributedString?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSAttributedString",
+                    "printedName": "Foundation.NSAttributedString",
+                    "usr": "c:objc(cs)NSAttributedString"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UITraitCollection",
+                "printedName": "UIKit.UITraitCollection",
+                "hasDefaultArg": true,
+                "usr": "c:objc(cs)UITraitCollection"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22ZendeskSDKUIComponents16TextMessageStyleV04richC16AttributedString8fromHTML15traitCollectionSo012NSAttributedH0CSgSS_So07UITraitL0CtF",
+            "mangledName": "$s22ZendeskSDKUIComponents16TextMessageStyleV04richC16AttributedString8fromHTML15traitCollectionSo012NSAttributedH0CSgSS_So07UITraitL0CtF",
+            "moduleName": "ZendeskSDKUIComponents",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Struct",
@@ -3154,67 +3197,6 @@
           },
           {
             "kind": "Var",
-            "name": "richTextMessage",
-            "printedName": "richTextMessage",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:22ZendeskSDKUIComponents20TextMessageRenderingV04richcD0SSSgvp",
-            "mangledName": "$s22ZendeskSDKUIComponents20TextMessageRenderingV04richcD0SSSgvp",
-            "moduleName": "ZendeskSDKUIComponents",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "isLet": true,
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Swift.String?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:22ZendeskSDKUIComponents20TextMessageRenderingV04richcD0SSSgvg",
-                "mangledName": "$s22ZendeskSDKUIComponents20TextMessageRenderingV04richcD0SSSgvg",
-                "moduleName": "ZendeskSDKUIComponents",
-                "implicit": true,
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
             "name": "corners",
             "printedName": "corners",
             "children": [
@@ -3452,7 +3434,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(message:richTextMessage:corners:style:isAnimated:messageStatus:messageDirection:)",
+            "printedName": "init(message:richTextAttributedString:corners:style:isAnimated:messageStatus:messageDirection:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -3470,13 +3452,13 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Swift.String?",
+                "printedName": "Foundation.NSAttributedString?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "NSAttributedString",
+                    "printedName": "Foundation.NSAttributedString",
+                    "usr": "c:objc(cs)NSAttributedString"
                   }
                 ],
                 "hasDefaultArg": true,
@@ -3527,11 +3509,12 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:22ZendeskSDKUIComponents20TextMessageRenderingV7message04richcD07corners5style10isAnimated0F6Status0F9DirectionACSS_SSSgSo12UIRectCornerVSgAA0cD5StyleVSbAC0dL0OAC0dM0Otcfc",
-            "mangledName": "$s22ZendeskSDKUIComponents20TextMessageRenderingV7message04richcD07corners5style10isAnimated0F6Status0F9DirectionACSS_SSSgSo12UIRectCornerVSgAA0cD5StyleVSbAC0dL0OAC0dM0Otcfc",
+            "usr": "s:22ZendeskSDKUIComponents20TextMessageRenderingV7message04richC16AttributedString7corners5style10isAnimated0F6Status0F9DirectionACSS_So012NSAttributedI0CSgSo12UIRectCornerVSgAA0cD5StyleVSbAC0dN0OAC0dO0Otcfc",
+            "mangledName": "$s22ZendeskSDKUIComponents20TextMessageRenderingV7message04richC16AttributedString7corners5style10isAnimated0F6Status0F9DirectionACSS_So012NSAttributedI0CSgSo12UIRectCornerVSgAA0cD5StyleVSbAC0dN0OAC0dO0Otcfc",
             "moduleName": "ZendeskSDKUIComponents",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           },
@@ -26759,27 +26742,27 @@
           },
           {
             "kind": "Var",
-            "name": "richTextMessage",
-            "printedName": "richTextMessage",
+            "name": "richTextAttributedString",
+            "printedName": "richTextAttributedString",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Swift.String?",
+                "printedName": "Foundation.NSAttributedString?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "NSAttributedString",
+                    "printedName": "Foundation.NSAttributedString",
+                    "usr": "c:objc(cs)NSAttributedString"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:22ZendeskSDKUIComponents25ImageMessageViewRenderingV08richTextD0SSSgvp",
-            "mangledName": "$s22ZendeskSDKUIComponents25ImageMessageViewRenderingV08richTextD0SSSgvp",
+            "usr": "s:22ZendeskSDKUIComponents25ImageMessageViewRenderingV24richTextAttributedStringSo012NSAttributedJ0CSgvp",
+            "mangledName": "$s22ZendeskSDKUIComponents25ImageMessageViewRenderingV24richTextAttributedStringSo012NSAttributedJ0CSgvp",
             "moduleName": "ZendeskSDKUIComponents",
             "declAttributes": [
               "HasStorage",
@@ -26797,21 +26780,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Swift.String?",
+                    "printedName": "Foundation.NSAttributedString?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
+                        "name": "NSAttributedString",
+                        "printedName": "Foundation.NSAttributedString",
+                        "usr": "c:objc(cs)NSAttributedString"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:22ZendeskSDKUIComponents25ImageMessageViewRenderingV08richTextD0SSSgvg",
-                "mangledName": "$s22ZendeskSDKUIComponents25ImageMessageViewRenderingV08richTextD0SSSgvg",
+                "usr": "s:22ZendeskSDKUIComponents25ImageMessageViewRenderingV24richTextAttributedStringSo012NSAttributedJ0CSgvg",
+                "mangledName": "$s22ZendeskSDKUIComponents25ImageMessageViewRenderingV24richTextAttributedStringSo012NSAttributedJ0CSgvg",
                 "moduleName": "ZendeskSDKUIComponents",
                 "implicit": true,
                 "accessorKind": "get"
@@ -27089,7 +27072,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(animatableImage:messageText:richTextMessage:imagePlaceHolderText:corners:style:state:customButtonRenderings:)",
+            "printedName": "init(animatableImage:messageText:richTextAttributedString:imagePlaceHolderText:corners:style:state:customButtonRenderings:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -27122,13 +27105,13 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Swift.String?",
+                "printedName": "Foundation.NSAttributedString?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "NSAttributedString",
+                    "printedName": "Foundation.NSAttributedString",
+                    "usr": "c:objc(cs)NSAttributedString"
                   }
                 ],
                 "hasDefaultArg": true,
@@ -27195,8 +27178,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:22ZendeskSDKUIComponents25ImageMessageViewRenderingV010animatableC011messageText04richiD0016imagePlaceHolderI07corners5style5state22customButtonRenderingsAcA010AnimatableC0V_SSSgA2NSo12UIRectCornerVSgAA0cdE5StyleVAA0cdE5StateOSayAA06CustomrF0VGtcfc",
-            "mangledName": "$s22ZendeskSDKUIComponents25ImageMessageViewRenderingV010animatableC011messageText04richiD0016imagePlaceHolderI07corners5style5state22customButtonRenderingsAcA010AnimatableC0V_SSSgA2NSo12UIRectCornerVSgAA0cdE5StyleVAA0cdE5StateOSayAA06CustomrF0VGtcfc",
+            "usr": "s:22ZendeskSDKUIComponents25ImageMessageViewRenderingV010animatableC011messageText04richI16AttributedString016imagePlaceHolderI07corners5style5state22customButtonRenderingsAcA010AnimatableC0V_SSSgSo012NSAttributedL0CSgANSo12UIRectCornerVSgAA0cdE5StyleVAA0cdE5StateOSayAA06CustomtF0VGtcfc",
+            "mangledName": "$s22ZendeskSDKUIComponents25ImageMessageViewRenderingV010animatableC011messageText04richI16AttributedString016imagePlaceHolderI07corners5style5state22customButtonRenderingsAcA010AnimatableC0V_SSSgSo012NSAttributedL0CSgANSo12UIRectCornerVSgAA0cdE5StyleVAA0cdE5StateOSayAA06CustomtF0VGtcfc",
             "moduleName": "ZendeskSDKUIComponents",
             "declAttributes": [
               "AccessControl"
@@ -53032,14 +53015,14 @@
     {
       "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/UIComponents\/UIComponents\/Source\/Public\/Components\/TextMessage\/TextMessageRendering.swift",
       "kind": "StringLiteral",
-      "offset": 1379,
+      "offset": 1541,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/UIComponents\/UIComponents\/Source\/Public\/Components\/TextMessage\/TextMessageRendering.swift",
       "kind": "BooleanLiteral",
-      "offset": 1532,
+      "offset": 1715,
       "length": 4,
       "value": "true"
     },
@@ -54789,7 +54772,7 @@
     {
       "filePath": "\/Users\/admin\/actions-runner\/_work\/native_messaging_sdk_ios\/native_messaging_sdk_ios\/UIComponents\/UIComponents\/Source\/Public\/Components\/ImageMessage\/ImageMessageViewRendering.swift",
       "kind": "Array",
-      "offset": 1415,
+      "offset": 1587,
       "length": 2,
       "value": "[]"
     },
